@@ -12,7 +12,7 @@
     "template:generate-cmt-table": "npx @kaiosilveira/refactoring-catalog-cli generate-cmt-table"
   },
   "devDependencies": {
-    "jest": "^29.0.3",
+    "jest": "^30.2.0",
     "@kaiosilveira/refactoring-catalog-cli": "^0.0.22"
   }
 }
